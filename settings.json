@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "SurvivalGG-fmEO.aternos.me:37772",
+    "ip": "SurvivalGG-fmEO.aternos.me",
     "port": 37772,
-    "version": "1.21.1"
+    "version": "1.21.11"
   },
   "position": {
     "enabled": true,
